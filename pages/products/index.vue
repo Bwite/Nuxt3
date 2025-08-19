@@ -19,9 +19,9 @@
     //products is a variable that holds the data fetched from the API
     const {data: Products} = await useFetch('https://fakestoreapi.com/products')
     useHead({
-        title: 'Nuxt3 | Merch',
+        title: 'Bwite`s Clothing Store',
         meta: [
-            { name: 'description', content: 'Nuxt3 merch' }
+            { name: 'description', content: 'clothes' }
         ]})
 </script>
 

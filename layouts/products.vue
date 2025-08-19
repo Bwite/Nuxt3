@@ -2,7 +2,7 @@
     <div>
         <header class="shadow-sm bg-white">
                     <nav class="container mx-auto p-4">
-                        <NuxtLink to="/products" class="font-bold"> Nuxt Shop </NuxtLink>
+                        <NuxtLink to="/products" class="font-bold"> Bwite's Store </NuxtLink>
                     </nav>
         </header>
         <!--output the page content-->
