@@ -3,8 +3,8 @@
         
 
         <h2>About</h2>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime fugiat ad blanditiis libero inventore quibusdam. Aliquid itaque commodi exercitationem quidem, atque reprehenderit error recusandae explicabo libero ratione, hic animi fugiat!</p>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vero dolores assumenda, nesciunt quidem aperiam repudiandae distinctio, adipisci cum maxime omnis facere quam odio, velit praesentium temporibus ratione in quod reprehenderit?</p>
+        <p>The day that this was written, side note- yes it is an ecommerce website with the current zmw to dollar rate. but then the day this was written i'd spend my morning exploring the books of wisdom, Job, Proverbs and Eccleastes.. i likely spelt that wrongly. Well on the morning of, I learnt a lot reading and listening to the stories around the books. esp for eccleastes, because at points i think i've had similar thoughts, so truly i questioned if the author was wise, but then i realised the author and the teacher, are two different people. the teacher, who comes accross as a critic is not the author. atleast thats what i learnt. much of the book is from the lens of the teacher, but the author is there in the background to remind us that the meaning of life is comes from God almighty, the creator of Heaven and Earth.</p>
+        
         <div>{{ data }}</div>
     </div>
 </template>
